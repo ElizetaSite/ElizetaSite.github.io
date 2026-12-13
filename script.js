@@ -5,6 +5,12 @@ const page = { ownerName: "Elizeta", subdomain: "elizeta.com.br" };
 const cards = [
   { name: "Luiz Felipe Elizeta dos Santos", description: "Desenvolvedor e pesquisador em IA. Portifólio.", image: "images/luiz.jpg", background: "images/luizBackGround.jpg", backgroundOpacity: 0.5,backgroundBaseColor: "#000000" , url: "https://luiz.elizeta.com.br" },
   { name: "Gustavo J. Elizeta", description: "Página pessoal e principais links.", image: "", url: "https://gustavo.elizeta.com.br" },
+  {
+    name: "Luiz Felipe Projetos",
+    description: "Conheça o projeto Joy Energy.",
+    image: "",
+    url: "https://joyenergy.elizeta.com.br",
+  },
 ];
 
 const ownerName = document.querySelector("#owner-name");
